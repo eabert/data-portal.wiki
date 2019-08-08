@@ -1,7 +1,7 @@
 Solr Setup  
 * https://docs.ckan.org/en/latest/maintaining/installing/install-from-source.html#setup-solr
 * https://devcenter.heroku.com/articles/websolr
-DataStore Setup   
+// DataStore Setup   
 * https://docs.ckan.org/en/latest/maintaining/datastore.html
 
 Geospatial link - extension for CKAN  
